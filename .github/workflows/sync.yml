@@ -52,6 +52,7 @@ jobs:
         env:
           HOMEBREW_NO_AUTO_UPDATE: '1'
           HOMEBREW_NO_ANALYTICS: '1'
+          RELEASE_TAG: ${{ needs.prepare.outputs.tag }}
         run: |
           set -euo pipefail
           tap=$(mktemp -d)
@@ -63,6 +64,8 @@ jobs:
           brew tap ahnafnafee/sysinfo "file://$tap"
           brew install ahnafnafee/sysinfo/sysinfo
           brew test ahnafnafee/sysinfo/sysinfo
+          sysinfo="$(brew --prefix)/bin/sysinfo"
+          test "$("$sysinfo" --version)" = "sysinfo $RELEASE_TAG"
 
   publish:
     needs: [prepare, test]

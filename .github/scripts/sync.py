@@ -41,7 +41,8 @@ def render(tag, statement):
   depends_on :macos
 
   def install
-    bin.install "sysinfo"
+    libexec.install "sysinfo", *Dir["sysinfo-runtime-v#{{version}}"]
+    bin.install_symlink libexec/"sysinfo"
     prefix.install "LICENSE", "third-party-licenses"
   end
 
