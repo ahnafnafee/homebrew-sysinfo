@@ -1,17 +1,17 @@
 class Sysinfo < Formula
   desc "Live terminal dashboard for system resources and process ownership"
   homepage "https://github.com/ahnafnafee/sysinfo"
-  version "0.2.0"
+  version "0.3.0"
   license "AGPL-3.0-only"
 
   on_arm do
-    url "https://github.com/ahnafnafee/sysinfo/releases/download/v0.2.0/sysinfo-v0.2.0-macos-arm64.tar.gz"
-    sha256 "439fec73e780e585b4a8fcb5933bb7bf3623e404d683bc984afc0a5411b3cd50"
+    url "https://github.com/ahnafnafee/sysinfo/releases/download/v0.3.0/sysinfo-v0.3.0-macos-arm64.tar.gz"
+    sha256 "31a90b21b4efd8ae2614f86dfd0e264496e29fc695a2036336ba26572ffd8bbb"
   end
 
   on_intel do
-    url "https://github.com/ahnafnafee/sysinfo/releases/download/v0.2.0/sysinfo-v0.2.0-macos-x64.tar.gz"
-    sha256 "2395b5ea96cd7be0cec31b415c10721084c7c8e89cc1015d5cb6cde71069eddc"
+    url "https://github.com/ahnafnafee/sysinfo/releases/download/v0.3.0/sysinfo-v0.3.0-macos-x64.tar.gz"
+    sha256 "e1237c97114ea577d065caac08b77a4ef335f27061fbd6f4845a0f2fbb06bc2e"
   end
 
   depends_on :macos
